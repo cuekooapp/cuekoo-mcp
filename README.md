@@ -9,6 +9,7 @@ Cuekoo is a social media growth tool for TikTok, Instagram and YouTube: find out
 | | |
 | --- | --- |
 | Website | <https://cuekoo.com> |
+| Registry | `io.github.cuekooapp/cuekoo` |
 | URL | `https://api.cuekoo.com/mcp` |
 | Transport | Streamable HTTP, JSON responses, stateless |
 | Auth | `Authorization: Bearer ck_...` — an organization API key from [Settings → Developer](https://cuekoo.com/docs/authentication) |
