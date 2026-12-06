@@ -1,0 +1,238 @@
+{
+  "generatedAt": "2026-12-06T10:16:52.229Z",
+  "server": {
+    "name": "cuekoo",
+    "url": "https://api.cuekoo.com/mcp",
+    "transport": "streamable-http",
+    "authentication": "Authorization: Bearer ck_... (organization API key)"
+  },
+  "toolCount": 38,
+  "groupCount": 7,
+  "groups": [
+    {
+      "title": "Research",
+      "tools": [
+        {
+          "name": "find_creators",
+          "title": "Find creators by topic",
+          "url": "https://cuekoo.com/docs/tools/find_creators"
+        },
+        {
+          "name": "get_research",
+          "title": "Get a research run",
+          "url": "https://cuekoo.com/docs/tools/get_research"
+        },
+        {
+          "name": "list_research",
+          "title": "List research",
+          "url": "https://cuekoo.com/docs/tools/list_research"
+        },
+        {
+          "name": "propose_research",
+          "title": "Research a topic",
+          "url": "https://cuekoo.com/docs/tools/propose_research"
+        },
+        {
+          "name": "start_research",
+          "title": "Start a research run",
+          "url": "https://cuekoo.com/docs/tools/start_research"
+        }
+      ]
+    },
+    {
+      "title": "Outliers & posts",
+      "tools": [
+        {
+          "name": "get_post_stats",
+          "title": "Get post stats",
+          "url": "https://cuekoo.com/docs/tools/get_post_stats"
+        },
+        {
+          "name": "list_outliers",
+          "title": "Find standout posts",
+          "url": "https://cuekoo.com/docs/tools/list_outliers"
+        },
+        {
+          "name": "score_posts",
+          "title": "Score posts against their creators",
+          "url": "https://cuekoo.com/docs/tools/score_posts"
+        },
+        {
+          "name": "search_videos",
+          "title": "Search videos across platforms",
+          "url": "https://cuekoo.com/docs/tools/search_videos"
+        }
+      ]
+    },
+    {
+      "title": "Creators & competitors",
+      "tools": [
+        {
+          "name": "list_competitors",
+          "title": "List competitors",
+          "url": "https://cuekoo.com/docs/tools/list_competitors"
+        },
+        {
+          "name": "list_creator_posts",
+          "title": "List creator posts",
+          "url": "https://cuekoo.com/docs/tools/list_creator_posts"
+        },
+        {
+          "name": "list_tracked_creators",
+          "title": "List tracked creators",
+          "url": "https://cuekoo.com/docs/tools/list_tracked_creators"
+        },
+        {
+          "name": "list_watchlists",
+          "title": "List watchlists",
+          "url": "https://cuekoo.com/docs/tools/list_watchlists"
+        },
+        {
+          "name": "search_creators",
+          "title": "Search creators",
+          "url": "https://cuekoo.com/docs/tools/search_creators"
+        },
+        {
+          "name": "search_similar_creators",
+          "title": "Find similar creators",
+          "url": "https://cuekoo.com/docs/tools/search_similar_creators"
+        },
+        {
+          "name": "update_competitors",
+          "title": "Update competitors",
+          "url": "https://cuekoo.com/docs/tools/update_competitors"
+        }
+      ]
+    },
+    {
+      "title": "Content analysis",
+      "tools": [
+        {
+          "name": "analyze_patterns",
+          "title": "Analyze recurring post patterns",
+          "url": "https://cuekoo.com/docs/tools/analyze_patterns"
+        },
+        {
+          "name": "analyze_post",
+          "title": "Analyze a video post",
+          "url": "https://cuekoo.com/docs/tools/analyze_post"
+        }
+      ]
+    },
+    {
+      "title": "Your channels & publishing",
+      "tools": [
+        {
+          "name": "connect_my_account",
+          "title": "Connect my account",
+          "url": "https://cuekoo.com/docs/tools/connect_my_account"
+        },
+        {
+          "name": "get_my_account_insights",
+          "title": "Get my account insights",
+          "url": "https://cuekoo.com/docs/tools/get_my_account_insights"
+        },
+        {
+          "name": "list_my_accounts",
+          "title": "List my connected accounts",
+          "url": "https://cuekoo.com/docs/tools/list_my_accounts"
+        },
+        {
+          "name": "list_my_media",
+          "title": "List my media",
+          "url": "https://cuekoo.com/docs/tools/list_my_media"
+        },
+        {
+          "name": "list_my_posts",
+          "title": "List my posts",
+          "url": "https://cuekoo.com/docs/tools/list_my_posts"
+        },
+        {
+          "name": "publish_post",
+          "title": "Create a draft or publish a post",
+          "url": "https://cuekoo.com/docs/tools/publish_post"
+        }
+      ]
+    },
+    {
+      "title": "Ideas & Inspo",
+      "tools": [
+        {
+          "name": "archive_idea",
+          "title": "Archive an idea",
+          "url": "https://cuekoo.com/docs/tools/archive_idea"
+        },
+        {
+          "name": "get_idea",
+          "title": "Get an idea",
+          "url": "https://cuekoo.com/docs/tools/get_idea"
+        },
+        {
+          "name": "list_ideas",
+          "title": "List ideas",
+          "url": "https://cuekoo.com/docs/tools/list_ideas"
+        },
+        {
+          "name": "list_inspo",
+          "title": "List Inspo",
+          "url": "https://cuekoo.com/docs/tools/list_inspo"
+        },
+        {
+          "name": "remove_inspo",
+          "title": "Remove a saved post",
+          "url": "https://cuekoo.com/docs/tools/remove_inspo"
+        },
+        {
+          "name": "save_idea",
+          "title": "Save an idea",
+          "url": "https://cuekoo.com/docs/tools/save_idea"
+        },
+        {
+          "name": "save_inspo",
+          "title": "Save to Inspo",
+          "url": "https://cuekoo.com/docs/tools/save_inspo"
+        },
+        {
+          "name": "update_idea",
+          "title": "Update an idea",
+          "url": "https://cuekoo.com/docs/tools/update_idea"
+        },
+        {
+          "name": "update_inspo",
+          "title": "Move a saved post",
+          "url": "https://cuekoo.com/docs/tools/update_inspo"
+        }
+      ]
+    },
+    {
+      "title": "Workspace & credits",
+      "tools": [
+        {
+          "name": "get_credit_balance",
+          "title": "Get credit balance",
+          "url": "https://cuekoo.com/docs/tools/get_credit_balance"
+        },
+        {
+          "name": "get_job_status",
+          "title": "Get job status",
+          "url": "https://cuekoo.com/docs/tools/get_job_status"
+        },
+        {
+          "name": "get_subscription_status",
+          "title": "Get subscription status",
+          "url": "https://cuekoo.com/docs/tools/get_subscription_status"
+        },
+        {
+          "name": "get_workspace_context",
+          "title": "Get workspace context",
+          "url": "https://cuekoo.com/docs/tools/get_workspace_context"
+        },
+        {
+          "name": "get_workspace_entitlements",
+          "title": "Get workspace allowances",
+          "url": "https://cuekoo.com/docs/tools/get_workspace_entitlements"
+        }
+      ]
+    }
+  ]
+}
