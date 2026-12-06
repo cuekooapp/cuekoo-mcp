@@ -95,6 +95,7 @@ const catalog = {
   generatedAt: new Date().toISOString(),
   server: {
     name: "cuekoo",
+    website: "https://cuekoo.com",
     url: "https://api.cuekoo.com/mcp",
     transport: "streamable-http",
     authentication: "Authorization: Bearer ck_... (organization API key)",

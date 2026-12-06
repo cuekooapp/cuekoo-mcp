@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-06T10:16:52.229Z",
+  "generatedAt": "2026-12-06T11:20:57.669Z",
   "server": {
     "name": "cuekoo",
+    "website": "https://cuekoo.com",
     "url": "https://api.cuekoo.com/mcp",
     "transport": "streamable-http",
     "authentication": "Authorization: Bearer ck_... (organization API key)"
