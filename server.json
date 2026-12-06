@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cuekooapp/cuekoo",
+  "title": "Cuekoo",
+  "description": "Cuekoo's hosted MCP server for social media research, scheduling and analytics. Website: https://cuekoo.com",
+  "repository": {
+    "url": "https://github.com/cuekooapp/cuekoo-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.cuekoo.com/mcp"
+    }
+  ]
+}
