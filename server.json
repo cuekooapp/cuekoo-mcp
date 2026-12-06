@@ -3,11 +3,12 @@
   "name": "io.github.cuekooapp/cuekoo",
   "title": "Cuekoo",
   "description": "Cuekoo MCP server for social media research, scheduling and analytics. https://cuekoo.com",
+  "websiteUrl": "https://cuekoo.com",
   "repository": {
     "url": "https://github.com/cuekooapp/cuekoo-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
