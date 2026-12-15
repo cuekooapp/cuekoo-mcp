@@ -98,7 +98,7 @@ openclaw mcp set cuekoo '{"url":"https://api.cuekoo.com/mcp","transport":"stream
 The catalog is generated from the public [Cuekoo docs](https://cuekoo.com/docs/tools) by `scripts/sync-tools.mjs` and refreshed every Monday. Do not edit the section between the markers by hand.
 
 <!-- TOOLS:START -->
-The server exposes **38 tools** in **7 groups**. MCP clients see them prefixed with `cuekoo_`; each link goes to the full input schema and credit price.
+The server exposes **37 tools** in **7 groups**. MCP clients see them prefixed with `cuekoo_`; each link goes to the full input schema and credit price.
 
 ### Research
 
@@ -108,12 +108,11 @@ The server exposes **38 tools** in **7 groups**. MCP clients see them prefixed w
 - [`propose_research`](https://cuekoo.com/docs/tools/propose_research) — Research a topic
 - [`start_research`](https://cuekoo.com/docs/tools/start_research) — Start a research run
 
-### Outliers & posts
+### Discover & posts
 
+- [`download_post`](https://cuekoo.com/docs/tools/download_post) — Download a video
 - [`get_post_stats`](https://cuekoo.com/docs/tools/get_post_stats) — Get post stats
-- [`list_outliers`](https://cuekoo.com/docs/tools/list_outliers) — Find standout posts
-- [`score_posts`](https://cuekoo.com/docs/tools/score_posts) — Score posts against their creators
-- [`search_videos`](https://cuekoo.com/docs/tools/search_videos) — Search videos across platforms
+- [`search_outliers`](https://cuekoo.com/docs/tools/search_outliers) — Search outlier videos
 
 ### Creators & competitors
 

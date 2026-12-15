@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:22:28.829Z",
+  "generatedAt": "2026-12-15T00:25:21.436Z",
   "server": {
     "name": "cuekoo",
     "website": "https://cuekoo.com",
@@ -7,7 +7,7 @@
     "transport": "streamable-http",
     "authentication": "Authorization: Bearer ck_... (organization API key)"
   },
-  "toolCount": 38,
+  "toolCount": 37,
   "groupCount": 7,
   "groups": [
     {
@@ -41,27 +41,22 @@
       ]
     },
     {
-      "title": "Outliers & posts",
+      "title": "Discover & posts",
       "tools": [
+        {
+          "name": "download_post",
+          "title": "Download a video",
+          "url": "https://cuekoo.com/docs/tools/download_post"
+        },
         {
           "name": "get_post_stats",
           "title": "Get post stats",
           "url": "https://cuekoo.com/docs/tools/get_post_stats"
         },
         {
-          "name": "list_outliers",
-          "title": "Find standout posts",
-          "url": "https://cuekoo.com/docs/tools/list_outliers"
-        },
-        {
-          "name": "score_posts",
-          "title": "Score posts against their creators",
-          "url": "https://cuekoo.com/docs/tools/score_posts"
-        },
-        {
-          "name": "search_videos",
-          "title": "Search videos across platforms",
-          "url": "https://cuekoo.com/docs/tools/search_videos"
+          "name": "search_outliers",
+          "title": "Search outlier videos",
+          "url": "https://cuekoo.com/docs/tools/search_outliers"
         }
       ]
     },
